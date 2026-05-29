@@ -1,0 +1,213 @@
+/* =========================
+   GLOBAL
+========================= */
+
+@import url("https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;600;700&display=swap");
+
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+  font-family: "DM Sans", Arial, sans-serif;
+}
+
+/* =========================
+   NAVBAR
+========================= */
+
+.navbar {
+  width: 100%;
+  background-color: #ffffff;
+  border-bottom: 1px solid #e8e8f0;
+  padding: 0 40px;
+  position: sticky;
+  top: 0;
+  z-index: 100;
+  backdrop-filter: blur(8px);
+}
+
+/* =========================
+   CONTAINER
+========================= */
+
+.navbar-container {
+  max-width: 1440px;
+  margin: 0 auto;
+  height: 64px;
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+}
+
+/* =========================
+   LEFT
+========================= */
+
+.navbar-left {
+  display: flex;
+  align-items: center;
+  gap: 40px;
+}
+
+/* =========================
+   LOGO
+========================= */
+
+.navbar-logo {
+  text-decoration: none;
+  font-size: 22px;
+  font-weight: 700;
+  letter-spacing: -0.5px;
+  color: #4444d4;
+  flex-shrink: 0;
+}
+
+/* =========================
+   LINKS
+========================= */
+
+.navbar-links {
+  display: flex;
+  align-items: center;
+  gap: 4px;
+}
+
+.navbar-links a {
+  text-decoration: none;
+  color: #555577;
+  font-size: 14px;
+  font-weight: 500;
+  padding: 6px 12px;
+  border-radius: 6px;
+  transition:
+    color 0.15s ease,
+    background-color 0.15s ease;
+  white-space: nowrap;
+}
+
+.navbar-links a:hover {
+  color: #4444d4;
+  background-color: #f0f0fd;
+}
+
+/* Link activo */
+.navbar-links a.active {
+  color: #4444d4;
+  background-color: #ebebfa;
+  font-weight: 600;
+}
+
+/* =========================
+   ACTIONS
+========================= */
+
+.navbar-actions {
+  display: flex;
+  align-items: center;
+  gap: 8px;
+  flex-shrink: 0;
+}
+
+/* =========================
+   OUTLINE BUTTON
+========================= */
+
+.navbar-btn-outline {
+  padding: 8px 16px;
+  border: 1.5px solid #4444d4;
+  border-radius: 8px;
+  background-color: transparent;
+  color: #4444d4;
+  text-decoration: none;
+  font-size: 14px;
+  font-weight: 500;
+  transition:
+    background-color 0.15s ease,
+    color 0.15s ease;
+  cursor: pointer;
+  white-space: nowrap;
+}
+
+.navbar-btn-outline:hover {
+  background-color: #4444d4;
+  color: white;
+}
+
+/* =========================
+   PRIMARY BUTTON
+========================= */
+
+.navbar-btn-primary {
+  padding: 8px 16px;
+  border: none;
+  border-radius: 8px;
+  background-color: #4444d4;
+  color: white;
+  text-decoration: none;
+  font-size: 14px;
+  font-weight: 500;
+  transition:
+    background-color 0.15s ease,
+    transform 0.1s ease;
+  cursor: pointer;
+  white-space: nowrap;
+}
+
+.navbar-btn-primary:hover {
+  background-color: #3333bb;
+}
+
+.navbar-btn-primary:active {
+  transform: scale(0.98);
+}
+
+/* =========================
+   PROFILE BUTTON
+========================= */
+
+.navbar-profile {
+  display: flex;
+  align-items: center;
+  gap: 6px;
+  padding: 8px 14px;
+  border: 1.5px solid #e0e0f0;
+  border-radius: 8px;
+  background-color: white;
+  color: #333355;
+  font-size: 14px;
+  font-weight: 500;
+  cursor: pointer;
+  transition:
+    border-color 0.15s ease,
+    background-color 0.15s ease;
+}
+
+.navbar-profile:hover {
+  border-color: #4444d4;
+  background-color: #f7f7fd;
+  color: #4444d4;
+}
+
+/* =========================
+   RESPONSIVE — MOBILE
+========================= */
+
+@media (max-width: 900px) {
+  .navbar {
+    padding: 0 20px;
+  }
+
+  .navbar-links {
+    display: none;
+  }
+
+  .navbar-logo {
+    font-size: 20px;
+  }
+}
+
+@media (max-width: 480px) {
+  .navbar-btn-outline {
+    display: none;
+  }
+}
